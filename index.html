@@ -1,0 +1,361 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dear Paola | 18 Chapters of You</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Caveat:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --cream: #fff9e9;
+  --paper: #fffdf5;
+  --yellow: #f3d77b;
+  --gold: #b38a35;
+  --brown: #51432e;
+  --muted: #8c7b60;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--brown);
+  font-family: 'DM Sans', sans-serif;
+}
+
+.page {
+  display: none;
+  min-height: 100vh;
+  padding: 35px 20px;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.page.active {
+  display: flex;
+  animation: appear .7s ease;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.small {
+  font-size: 11px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+h1, h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+}
+
+h1 {
+  font-size: clamp(43px, 10vw, 76px);
+  line-height: 1.12;
+  margin: 20px 0;
+}
+
+h2 {
+  font-size: clamp(30px, 7vw, 45px);
+  margin: 12px 0;
+}
+
+.script {
+  font-family: 'Caveat', cursive;
+  font-size: 27px;
+  color: var(--gold);
+}
+
+.cover-card {
+  width: min(100%, 580px);
+  padding: 50px 25px;
+  border: 1px solid #e9d9a8;
+  background: var(--paper);
+  box-shadow: 8px 8px 0 #eadba9;
+  position: relative;
+}
+
+.flower {
+  font-size: 30px;
+  margin: 20px;
+}
+
+button {
+  border: none;
+  background: var(--brown);
+  color: white;
+  padding: 14px 27px;
+  border-radius: 3px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 12px;
+  letter-spacing: 2px;
+  cursor: pointer;
+  margin-top: 25px;
+  transition: .25s;
+}
+
+button:hover {
+  background: var(--gold);
+  transform: translateY(-2px);
+}
+
+.paper {
+  width: min(100%, 680px);
+  background: var(--paper);
+  padding: 30px 23px;
+  border: 1px solid #eadfbd;
+  box-shadow: 0 10px 35px #8a75401a;
+}
+
+.photo-frame {
+  width: min(100%, 420px);
+  margin: 25px auto;
+  padding: 12px 12px 42px;
+  background: white;
+  box-shadow: 0 5px 20px #00000018;
+  transform: rotate(-1deg);
+}
+
+.photo-frame img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.message {
+  text-align: left;
+  line-height: 1.9;
+  font-size: 14px;
+  color: #655740;
+  margin: 25px auto;
+  max-width: 540px;
+}
+
+.message p { margin-bottom: 17px; }
+
+.confession {
+  text-align: left;
+  line-height: 2;
+  font-size: 14px;
+  color: #655740;
+  max-width: 540px;
+  margin: 25px auto;
+}
+
+.confession p { margin-bottom: 18px; }
+
+.signature {
+  font-family: 'Caveat', cursive;
+  font-size: 28px;
+  color: var(--gold);
+  text-align: right;
+  margin-top: 30px;
+}
+
+.footer {
+  margin-top: 30px;
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #a99a7c;
+}
+
+.decoration {
+  position: absolute;
+  opacity: .35;
+  font-size: 35px;
+  pointer-events: none;
+}
+
+.top-left { top: 25px; left: 20px; }
+.bottom-right { bottom: 25px; right: 20px; }
+
+@media (max-width: 480px) {
+  .page { padding: 22px 15px; }
+  .paper { padding: 25px 18px; }
+  .message, .confession { font-size: 13px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1: COVER -->
+<section class="page active" id="page1">
+  <span class="decoration top-left">✿</span>
+  <span class="decoration bottom-right">✧</span>
+
+  <div class="cover-card">
+    <div class="small">A little something for you</div>
+    <div class="flower">🌼</div>
+
+    <div class="script">To someone worth celebrating,</div>
+
+    <h1>Dear<br>Paola</h1>
+
+    <div class="script">18 Chapters of You</div>
+
+    <p style="font-size:12px; letter-spacing:2px; margin-top:30px;">
+      DECEMBER 2026
+    </p>
+
+    <button onclick="showPage(2)">OPEN YOUR LETTER →</button>
+  </div>
+
+  <div class="footer">MADE WITH SINCERITY · MARK</div>
+</section>
+
+
+<!-- PAGE 2: BIRTHDAY MESSAGE -->
+<section class="page" id="page2">
+  <div class="paper">
+    <div class="small">Chapter eighteen · A celebration</div>
+
+    <h2>Happy 18th Birthday!</h2>
+    <div class="script">For you, Paola ♡</div>
+
+    <div class="photo-frame">
+      <img
+        src="https://user85907.na.imgto.link/public/20261226/6ac094fbf4c51014d1e44f3d-happy.avif"
+        alt="Paola's birthday photograph"
+      >
+    </div>
+
+    <div class="message">
+      <p>Happy 18th Birthday, Pao!</p>
+
+      <p>
+        Today marks another beautiful chapter of your life.
+        I hope you know how much I appreciate the person you are.
+        Your intelligence, leadership, and the way you connect
+        with people are some of the things I genuinely admire about you.
+      </p>
+
+      <p>
+        You have a presence that inspires people around you.
+        I hope you never lose the qualities that make you uniquely you.
+      </p>
+
+      <p>
+        As you enter another chapter of your life, I wish you
+        good health, genuine happiness, meaningful friendships,
+        healthy relationships, and opportunities that will help
+        you grow into the person you dream of becoming.
+      </p>
+
+      <p>
+        May you always be guided and protected in every path
+        you choose. May life give you more reasons to smile,
+        more memories to treasure, and more birthdays to celebrate.
+      </p>
+
+      <p>
+        You know how much I care about you and how much your
+        presence means to me. You deserve every beautiful thing
+        life has to offer.
+      </p>
+
+      <p>
+        Happy 18th birthday again, Paola! ♡
+      </p>
+    </div>
+
+    <div class="script">With warmest wishes,</div>
+    <div class="signature">Mark ♡</div>
+
+    <button onclick="showPage(3)">TURN THE PAGE →</button>
+  </div>
+  <div class="footer">A MEMORY PRESERVED IN WORDS</div>
+</section>
+
+
+<!-- PAGE 3: CONFESSION -->
+<section class="page" id="page3">
+  <div class="paper">
+    <div class="small">The final chapter · Something personal</div>
+
+    <h2>One Last Thing...</h2>
+    <div class="script">Something I've wanted to tell you</div>
+
+    <div class="confession">
+      <p>
+        Ilang beses ko mang pigilan ang sarili ko, ilang beses
+        mang subukan na lumayo, ikaw pa rin. I don't know how
+        to explain it perfectly, but my feelings have remained
+        despite the time and distance.
+      </p>
+
+      <p>
+        I also want to apologize if there were moments when
+        I made you uncomfortable. I know that feelings should
+        never become a reason to pressure someone, and I am
+        still learning how to become a better person.
+      </p>
+
+      <p>
+        I want you to know that my intentions are sincere.
+        If there's one thing I would still hope for, it is the
+        chance to court you. Not because I expect anything
+        in return, but because I would like the opportunity
+        to show my intentions through consistency, respect,
+        and actions.
+      </p>
+
+      <p>
+        I am willing to be patient, but I also understand that
+        you have your own pace and decisions. You do not owe
+        me an answer, a chance, or the same feelings.
+        Whatever your response may be, I will respect it.
+      </p>
+
+      <p>
+        I didn't make this little website just to greet you.
+        I also wanted to give you something that would hold
+        the words I couldn't always say in person.
+      </p>
+
+      <p>
+        Whatever happens after this, I hope you continue
+        to become the person you want to be. I only wanted
+        to be someone who could make it a little brighter.
+      </p>
+    </div>
+
+    <div class="signature">
+      With all sincerity,<br>
+      Mark ♡
+    </div>
+
+    <div class="flower">🌼</div>
+    <div class="script">The end of this little letter,<br>but never the end of good wishes.</div>
+
+    <button onclick="showPage(1)">READ AGAIN ↻</button>
+  </div>
+  <div class="footer">18 CHAPTERS OF YOU · 2026</div>
+</section>
+
+
+<script>
+function showPage(number) {
+  document.querySelectorAll('.page').forEach(page => {
+    page.classList.remove('active');
+  });
+
+  document.getElementById('page' + number).classList.add('active');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+</script>
+
+</body>
+</html>
